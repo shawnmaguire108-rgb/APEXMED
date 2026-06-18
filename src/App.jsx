@@ -56,8 +56,8 @@ function MapPinIcon({ className = "", size = 18 }) {
 }
 
 const locations = [
-  "637 South 52nd Street, Philadelphia, PA 19143",
-  "1335 West Tabor Road, Suite 305, Philadelphia, PA 19141",
+  "West Philadelphia Office, 637 South 52nd Street, Philadelphia, PA 19143",
+  "Olney Office, 1335 West Tabor Road, Suite 305, Philadelphia, PA 19141",
 ];
 
 const phoneNumber = "215-472-3500";
